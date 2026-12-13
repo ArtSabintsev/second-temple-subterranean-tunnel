@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 data/processed/exp2b_cache/
 data/processed/grok_tunnel_batches/
+data/processed/enoch_cache/

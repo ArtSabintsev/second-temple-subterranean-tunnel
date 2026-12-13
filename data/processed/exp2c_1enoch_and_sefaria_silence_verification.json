@@ -1,0 +1,384 @@
+[
+  {
+    "cluster": "Exp2B_Enoch_Astronomy",
+    "motif_title": "Enoch's 300-year angelic astronomy curriculum & Eden residence",
+    "stratum_a_citation": "2 Enoch 3-9 (cf. Jubilees 4:17-21)",
+    "stratum_c_citation": "Midrash Aggadah, Genesis 5:24",
+    "classical_rabbinic_status": "ABSENT_OR_SUPPRESSED",
+    "transmission_hypothesis": "SUBTERRANEAN_JEWISH",
+    "sefaria_hebrew_queries": [
+      "עיבור ותקופות ומזלות",
+      "חנוך שלש מאות שנה בגן עדן"
+    ],
+    "sefaria_live_silence_verification": [
+      {
+        "query_hebrew": "עיבור ותקופות ומזלות",
+        "total_sefaria_hits": 1,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 1,
+        "sample_classical_refs": [],
+        "sample_late_refs": [
+          "Midrash Aggadah, Genesis 5:24:1"
+        ]
+      },
+      {
+        "query_hebrew": "חנוך שלש מאות שנה בגן עדן",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      }
+    ]
+  },
+  {
+    "cluster": "Exp2B_Nimrod_Flood_Fear",
+    "motif_title": "Post-Flood terror keeps humanity massed under Nimrod in Babel",
+    "stratum_a_citation": "Josephus, Antiquities I.4",
+    "stratum_c_citation": "Pirkei DeRabbi Eliezer 11:12",
+    "classical_rabbinic_status": "ABSENT_OR_SUPPRESSED",
+    "transmission_hypothesis": "INDETERMINATE",
+    "sefaria_hebrew_queries": [
+      "יראים ממי המבול נמרוד",
+      "יושבין במקום אחד ממי המבול"
+    ],
+    "sefaria_live_silence_verification": [
+      {
+        "query_hebrew": "יראים ממי המבול נמרוד",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      },
+      {
+        "query_hebrew": "יושבין במקום אחד ממי המבול",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      }
+    ]
+  },
+  {
+    "cluster": "Exp2B_Cain_Wife_Named",
+    "motif_title": "Cain's twin sister-wife given proper name (Awan -> Qalmana)",
+    "stratum_a_citation": "Book of Jubilees 4:14",
+    "stratum_c_citation": "Chronicles of Jerahmeel XXIV",
+    "classical_rabbinic_status": "ABSENT_OR_SUPPRESSED",
+    "transmission_hypothesis": "BACK_BORROWING_EXTERNAL",
+    "sefaria_hebrew_queries": [
+      "קלמנא קין",
+      "אוון אשת קין"
+    ],
+    "sefaria_live_silence_verification": [
+      {
+        "query_hebrew": "קלמנא קין",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      },
+      {
+        "query_hebrew": "אוון אשת קין",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      }
+    ]
+  },
+  {
+    "cluster": "Exp2B_Samael_Recruits_Serpent",
+    "motif_title": "Samael descends and inspects beasts to recruit serpent/camel",
+    "stratum_a_citation": "Apocalypse of Moses 15-17",
+    "stratum_c_citation": "Pirkei DeRabbi Eliezer 13:2 / Chronicles of Jerahmeel XXII",
+    "classical_rabbinic_status": "MARGINAL_OR_TRANSFORMED",
+    "transmission_hypothesis": "INDETERMINATE",
+    "sefaria_hebrew_queries": [
+      "סמאל רוכב על הנחש",
+      "סמאל כמין גמל"
+    ],
+    "sefaria_live_silence_verification": [
+      {
+        "query_hebrew": "סמאל רוכב על הנחש",
+        "total_sefaria_hits": 4,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      },
+      {
+        "query_hebrew": "סמאל כמין גמל",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      }
+    ]
+  },
+  {
+    "cluster": "Exp2A_Four_Archangels_Uriel",
+    "motif_title": "Four-archangel throne tetrad (Michael, Gabriel, Uriel, Raphael)",
+    "stratum_a_citation": "1 Enoch 9:1 / Apocalypse of Moses 40:2",
+    "stratum_c_citation": "Pirkei DeRabbi Eliezer 4:3 / Bamidbar Rabbah 2:10",
+    "classical_rabbinic_status": "ABSENT_OR_SUPPRESSED",
+    "transmission_hypothesis": "SUBTERRANEAN_JEWISH",
+    "sefaria_hebrew_queries": [
+      "מיכאל גבריאל אוריאל רפאל",
+      "ארבע כיתות של מלאכי השרת אוריאל"
+    ],
+    "sefaria_live_silence_verification": [
+      {
+        "query_hebrew": "מיכאל גבריאל אוריאל רפאל",
+        "total_sefaria_hits": 58,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 18,
+        "sample_classical_refs": [],
+        "sample_late_refs": [
+          "Sulam on Zohar, Pinchas 198:2",
+          "Sulam on Zohar, Terumah 385:1",
+          "Ohr HaChammah on Zohar 3:237a:3",
+          "Sulam on Zohar, Beha'alotcha 101:1",
+          "Sulam on Zohar, Vayakhel 53:1"
+        ]
+      },
+      {
+        "query_hebrew": "ארבע כיתות של מלאכי השרת אוריאל",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      }
+    ]
+  },
+  {
+    "cluster": "1Enoch_Watchers_Azazel",
+    "motif_title": "Named heavenly pair Shemihazah and Azazel descend and are implicated in the pre-flood corruption",
+    "stratum_a_citation": "1 Enoch 6:3-7; 8:1-3; 9:6",
+    "stratum_a_detail": "Semjaza/Semiazaz is the leader who proposes the oath; Azazel teaches metallurgy, jewelry, and cosmetics and is charged with teaching all unrighteousness and revealing eternal secrets.",
+    "stratum_c_citation": "Chronicles of Jerahmeel XXV; Targum Pseudo-Jonathan on Genesis 6:4",
+    "stratum_c_detail": "Jerahmeel names exactly two angels, Shemhazai and Azael, who present themselves before God over the generations of Enosh and the flood. Pseudo-Jonathan places Schamchazai and Uzziel on earth as angels who fell from heaven in the Gen 6:4 setting.",
+    "name_or_term_shift": "Semjaza/Semiazaz becomes Shemhazai/Schamchazai; Azazel becomes Azael, and in Pseudo-Jonathan is replaced by Uzziel",
+    "classical_rabbinic_status": "MARGINAL_OR_TRANSFORMED",
+    "classical_attestation_if_any": "b. Yoma 67b (school of R. Ishmael: Azazel atones for ma'aseh Uzza va-Azael); the descent narrative itself is not told",
+    "transmission_hypothesis": "SUBTERRANEAN_JEWISH",
+    "sefaria_hebrew_queries": [
+      "מעשה עוזא ועזאל",
+      "שמחזאי ועזאל ירדו"
+    ],
+    "rationale": "The proper-name pair is a Second Temple onomasticon, not a reading forced by Genesis 6. Bavli Yoma only alludes to an already-known affair of Uzza and Azael, while the named descent reappears in full only in late narrative midrash.",
+    "sefaria_live_silence_verification": [
+      {
+        "query_hebrew": "מעשה עוזא ועזאל",
+        "total_sefaria_hits": 21,
+        "classical_rabbinic_hits_in_top25": 3,
+        "late_midrash_hits_in_top25": 1,
+        "sample_classical_refs": [
+          "Yoma 67b:7",
+          "Mishnat Eretz Yisrael on Mishnah Yoma 6:8:8",
+          "Mishnat Eretz Yisrael on Mishnah Yoma 4:1:3"
+        ],
+        "sample_late_refs": [
+          "Otzar Midrashim, Shamchazai & Azael, Introduction 1"
+        ]
+      },
+      {
+        "query_hebrew": "שמחזאי ועזאל ירדו",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      }
+    ]
+  },
+  {
+    "cluster": "1Enoch_Watchers_Azazel",
+    "motif_title": "Angels abandon their holy station in heaven, lust after human women, and take them as wives",
+    "stratum_a_citation": "1 Enoch 6:1-2; 12:3-4",
+    "stratum_a_detail": "The children of heaven see the beautiful daughters of men, choose wives, and beget children. The Watchers are then charged with having left the high heaven, the holy eternal place, defiled themselves with women, and taken wives.",
+    "stratum_c_citation": "Pirkei DeRabbi Eliezer 22:5",
+    "stratum_c_detail": "Angels who fell from their holy place in heaven see the daughters of the generations of Cain, go astray after them, and take wives, with Genesis 6:2 cited as the proof-text. Pseudo-Jonathan on Genesis 6:2-4 supplies the same fall-and-marriage frame.",
+    "name_or_term_shift": "Watchers / children of heaven become angels who fell from their holy place; bene elohim is retained only as the scriptural hook",
+    "classical_rabbinic_status": "MARGINAL_OR_TRANSFORMED",
+    "classical_attestation_if_any": "Suppressed as angelic exegesis in Bereshit Rabbah 26:5 (R. Simeon b. Yohai: bene elohim means judges/nobles, and he curses whoever calls them divine beings); only the bare name-allusion survives in b. Yoma 67b",
+    "transmission_hypothesis": "SUBTERRANEAN_JEWISH",
+    "sefaria_hebrew_queries": [
+      "נפלו ממקום קדושתם",
+      "יצאו ממעונם שבשמים"
+    ],
+    "rationale": "Genesis 6:2 does not say the sons of God fell from a holy station. Classical midrash actively replaces that reading with human judges, and the Enochic fall-from-holiness formulation returns in Pirkei de-Rabbi Eliezer and the late Targum.",
+    "sefaria_live_silence_verification": [
+      {
+        "query_hebrew": "נפלו ממקום קדושתם",
+        "total_sefaria_hits": 2,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      },
+      {
+        "query_hebrew": "יצאו ממעונם שבשמים",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      }
+    ]
+  },
+  {
+    "cluster": "1Enoch_Watchers_Azazel",
+    "motif_title": "Eyelid paint and cosmetic adornment sexualize the women in the Watchers' sin",
+    "stratum_a_citation": "1 Enoch 8:1-2",
+    "stratum_a_detail": "Azazel makes known bracelets, ornaments, antimony, the beautifying of the eyelids, costly stones, and tinctures, after which fornication and general corruption spread.",
+    "stratum_c_citation": "Pirkei DeRabbi Eliezer 22:5; Targum Pseudo-Jonathan on Genesis 6:2",
+    "stratum_c_detail": "The daughters of Cain walk about naked with eyes painted like harlots, and the fallen angels go astray after them. Pseudo-Jonathan describes the daughters as beautiful, painted, and curled, with flesh exposed.",
+    "name_or_term_shift": "Azazel's instruction in antimony and eyelid beautification is relocated onto the women themselves, who are already painted when the angels see them",
+    "classical_rabbinic_status": "ABSENT_OR_SUPPRESSED",
+    "classical_attestation_if_any": "none",
+    "transmission_hypothesis": "SUBTERRANEAN_JEWISH",
+    "sefaria_hebrew_queries": [
+      "עיניהם צבועות כזונות",
+      "כחל ופירכוס בנות"
+    ],
+    "rationale": "Eye-paint is not in the biblical 'they were fair.' The specific cosmetic lure matches Azazel's Enochic syllabus, but the late texts invert agency from angelic teacher to already-painted women, a form absent from Bereshit Rabbah and the Bavli.",
+    "sefaria_live_silence_verification": [
+      {
+        "query_hebrew": "עיניהם צבועות כזונות",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      },
+      {
+        "query_hebrew": "כחל ופירכוס בנות",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      }
+    ]
+  },
+  {
+    "cluster": "1Enoch_Astronomy_Portals",
+    "motif_title": "Numbered solar gates: east-rising and west-setting apertures with a distinct middle station",
+    "stratum_a_citation": "1 Enoch 72:2-3; 74:5",
+    "stratum_a_detail": "The sun rises in eastern heavenly portals and sets in western ones: six portals for rising and six for setting, shared with the moon and star-leaders. In two months the moon sets with the sun specifically in the two middle portals, the third and the fourth, and otherwise moves among the sixth and the sun's rising portal.",
+    "stratum_c_citation": "Pirkei DeRabbi Eliezer 6:10; Pirkei DeRabbi Eliezer 6:12",
+    "stratum_c_detail": "The sun goes out through 366 apertures and enters from the east, rising 183 degrees in the east and declining 183 in the west, in seasonal blocks of 90 and 91 days. It goes forth through the eastern apertures and sets through the opposite western ones. The middle aperture is named Nogah; a separate mid-firmament aperture named Mezarim is not used for ordinary rising or setting.",
+    "name_or_term_shift": "Enoch's twelve numbered portals (six east, six west; middle gates = third and fourth) become PRE's 366 day-counted חלונות, with the middle station renamed Nogah and Mezarim",
+    "classical_rabbinic_status": "ABSENT_OR_SUPPRESSED",
+    "classical_attestation_if_any": "none",
+    "transmission_hypothesis": "SUBTERRANEAN_JEWISH",
+    "sefaria_hebrew_queries": [
+      "חלונות החמה זורחת",
+      "ששה שערים במזרח"
+    ],
+    "rationale": "Both texts teach a non-biblical architecture in which the sun's annual course is a passage through countable heavenly openings, east opposite west, with the middle opening singled out. That gate-count is missing from Mishnah through Bavli and Bereshit Rabbah; the Hebrew astronomical book already had it at Qumran, so PRE is more likely a Jewish survival than a medieval borrowing from Ethiopic Enoch. The 365¼-day and 28-year cycle in PRE 6:5 are a different, fully classical system (b. Eruvin 56a; b. Berakhot 59b) and are not this parallel.",
+    "sefaria_live_silence_verification": [
+      {
+        "query_hebrew": "חלונות החמה זורחת",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      },
+      {
+        "query_hebrew": "ששה שערים במזרח",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      }
+    ]
+  },
+  {
+    "cluster": "1Enoch_Astronomy_Portals",
+    "motif_title": "Cardinal outlets of blessing-dew and rain versus hail, snow, and cold",
+    "stratum_a_citation": "1 Enoch 34:2-3; 36:1",
+    "stratum_a_detail": "At the northern ends, three open heavenly portals emit north winds carrying cold, hail, frost, snow, dew, and rain: one portal blows for good, and the other two blow with violence and affliction. At the southern ends, three open portals emit dew, rain, and wind.",
+    "stratum_c_citation": "Pirkei DeRabbi Eliezer 3:11",
+    "stratum_c_detail": "Of the four created quarters, the south sends the dews of blessing and the rains of blessing into the world, while the west holds the treasuries of snow and the treasuries of hail, and from there cold comes forth into the world. The east is reserved for light, not for these precipitations.",
+    "name_or_term_shift": "Enoch's open wind-portals (beneficial hail-snow-cold and dew-rain from the north; dew and rain from the south) shift to PRE's quarter-sources and western treasuries (blessing dew and rain fixed in the south; snow, hail, and cold moved to the west)",
+    "classical_rabbinic_status": "MARGINAL_OR_TRANSFORMED",
+    "classical_attestation_if_any": "b. Bava Batra 25a (four daily winds of unequal effect; north wind required for the world; no portals, no quarter-assigned dew, rain, hail, or snow)",
+    "transmission_hypothesis": "INDETERMINATE",
+    "sefaria_hebrew_queries": [
+      "טללי ברכה וגשמים",
+      "אוצרות שלג וברד"
+    ],
+    "rationale": "Both texts go beyond a generic four-wind cosmology and assign beneficial dew and rain to one cardinal sector and hail, snow, and cold to another. Classical rabbinic literature has differentiated winds but not this efflux map; because PRE also has Job's treasuries available and relocates the destructive set from Enoch's north to the west, subterranean Enochic transmission and independent exegesis of Job 38:22 remain equally plausible.",
+    "sefaria_live_silence_verification": [
+      {
+        "query_hebrew": "טללי ברכה וגשמים",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      },
+      {
+        "query_hebrew": "אוצרות שלג וברד",
+        "total_sefaria_hits": 13,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 5,
+        "sample_classical_refs": [],
+        "sample_late_refs": [
+          "Notes and Corrections on Midrash Aggadah, Exodus 27:10",
+          "Yalkut Shimoni on Nach 913:2",
+          "Midrash Tanchuma, Terumah 11:1",
+          "Midrash Tanchuma, Terumah 11:1",
+          "Otzar Midrashim, Pesikta, Pesikta Chadata 25"
+        ]
+      }
+    ]
+  },
+  {
+    "cluster": "1Enoch_Leviathan_Behemoth_Throne",
+    "motif_title": "Human royal elect enthroned in heaven opposite or upon the glory-throne, with other kings arrayed in attendance",
+    "stratum_a_citation": "1 Enoch 45:3",
+    "stratum_a_detail": "The Elect One sits on the throne of glory and tries works (45:3). At 55:4 the mighty kings must behold that same session, in which he judges Azazel, his associates, and his hosts.",
+    "stratum_c_citation": "Heikhalot Rabbati 7:2",
+    "stratum_c_detail": "David ascends to the heavenly school and sits on a throne of fire set opposite the throne of his Creator; kings of the house of David sit before him and kings of the house of Israel stand behind him.",
+    "name_or_term_shift": "Elect One seated on the single throne of glory to judge Azazel → David on a separate throne of fire opposite the Creator; demonic judgment drops out, royal court protocol remains",
+    "classical_rabbinic_status": "ABSENT_OR_SUPPRESSED",
+    "classical_attestation_if_any": "Bavli Hagigah 14a and Bavli Sanhedrin 38b: R. Akiva reads Dan 7:9 as one throne for God and one for David, and the sugya explicitly rejects that reading. No Mishnah-to-Bavli passage seats David on a fiery throne opposite the Creator with the kings in attendance.",
+    "transmission_hypothesis": "INDEPENDENT_EXEGETICAL",
+    "sefaria_hebrew_queries": [
+      "כסא של אש",
+      "כנגד כסא יוצרו"
+    ],
+    "rationale": "The shared extra-biblical point is a human king enthroned in the divine court while other kings attend, which is a positive reading of Daniel 7:9’s plural thrones. Classical sources record that reading only to veto it, and Hekhalot restores a Davidic throne opposite the Creator without the Parables’ Azazel trial, so Daniel 7 plus the suppressed Akivan option accounts for the overlap. The supplied Enoch chunks contain no Leviathan or Behemoth scene to set beside Jerahmeel VI.",
+    "sefaria_live_silence_verification": [
+      {
+        "query_hebrew": "כסא של אש",
+        "total_sefaria_hits": 8,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 1,
+        "sample_classical_refs": [],
+        "sample_late_refs": [
+          "Otzar Midrashim, The Ten Martyrs, Midrash on the Ten Martyrs"
+        ]
+      },
+      {
+        "query_hebrew": "כנגד כסא יוצרו",
+        "total_sefaria_hits": 0,
+        "classical_rabbinic_hits_in_top25": 0,
+        "late_midrash_hits_in_top25": 0,
+        "sample_classical_refs": [],
+        "sample_late_refs": []
+      }
+    ]
+  }
+]
