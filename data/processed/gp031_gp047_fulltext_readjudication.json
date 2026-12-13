@@ -1,0 +1,16 @@
+[
+  {
+    "candidate_id": "GP-031",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "b. Hagigah 13b (hayyot, four faces/wings, Ezek 1:6); b. Yoma 77a and b. Hagigah 15a (pargod); b. Bava Metzia 86b (Michael, Gabriel, Raphael). No Mishnah, Tosefta, Mekhilta, Sifra, Sifrei, Bereshit/Vayikra Rabbah, PRK, Yerushalmi, or Bavli passage retells Apoc. Mos. 35\u201343.",
+    "transmission_hypothesis": "NA",
+    "hostile_critique": "These are not the same unit. Apoc. Mos. 35\u201343 is an Adam-death narrative (Seth\u2019s vision, sun and moon blackened before the Light, Acherusian triple washing, soporific fragrance of paradise, Abel left unburied, six-day mourning, tomb sealed until the rib returns); PRE 4:3 is a merkavah set-piece on Ps 104:4 and Ezekiel 1 (angels as wind and fire, four camps, pargod, hayyot). The only overlap is stock theophany vocabulary plus a parenthetical archangel list in Charles that the Greek burial scene does not securely carry. Shared cherubim, winds, and a throne are Ezekiel/Psalm diction already domesticated in Bavli Hagigah, not a subterranean survival of the Adam apocalypse."
+  },
+  {
+    "candidate_id": "GP-047",
+    "verdict": "CLASSICAL_ATTESTED_FALSE_GAP",
+    "classical_counter_citation": "b. Sanhedrin 38b (angelic \u2018what is man,\u2019 opposition to Adam\u2019s creation, angels unable to name the creatures, Adam names them); Bereshit Rabbah 17:4 (same naming contest); b. Sanhedrin 59b and Bereshit Rabbah 18\u201320 (the serpent\u2019s own envy and lust, with no Satan speaking through its mouth).",
+    "transmission_hypothesis": "INDEPENDENT_EXEGETICAL",
+    "hostile_critique": "PRE 13:1 as given is Amoraic, not an eighth-century resurrection of Apoc. Mos. 15\u201317. Sanhedrin 38b and Bereshit Rabbah 17:4 already have Ps 8/144-style angelic protest and the failed angelic naming that forces the concession to Adam; the last sentence only turns that stock rivalry into a plot to make him sin. Apoc. Mos. 15\u201317 lacks the naming contest entirely and runs a different myth: an already-expelled devil, gendered guard-lots, Satan disguised as a hymn-singing angel on the wall at the hour of worship, and the serpent as mouthpiece. Classical rabbinic serpent etiology (Sanh. 59b; Ber. R. 18\u201320) keeps the animal\u2019s own envy and never tells that scene, so the paired texts meet only at generic celestial jealousy."
+  }
+]

@@ -1,0 +1,202 @@
+{
+  "corpus_counts_after_tanakh_subtraction": {
+    "A": 1189,
+    "C": 5463,
+    "B": 6093
+  },
+  "tanakh_chapters_indexed": 929,
+  "common_biblical_words_suppressed": 1651,
+  "total_raw_candidates_passing_threshold": 165,
+  "deduplicated_top_candidates": 60,
+  "global_a_max_sim_to_b_mean": 0.1786,
+  "global_a_max_sim_to_c_mean": 0.2026,
+  "fraction_of_2t_passages_closer_to_late_c_than_classical_b": 0.709,
+  "per_second_temple_source_shift": {
+    "2 Baruch": {
+      "n_passages": 13,
+      "mean_max_sim_classical_b": 0.1592,
+      "mean_max_sim_late_c": 0.1867,
+      "frac_closer_to_late_c": 0.8462
+    },
+    "2 Enoch": {
+      "n_passages": 28,
+      "mean_max_sim_classical_b": 0.1858,
+      "mean_max_sim_late_c": 0.2049,
+      "frac_closer_to_late_c": 0.7857
+    },
+    "Against Apion": {
+      "n_passages": 76,
+      "mean_max_sim_classical_b": 0.1508,
+      "mean_max_sim_late_c": 0.1596,
+      "frac_closer_to_late_c": 0.6447
+    },
+    "Antiquities of the Jews (Josephus)": {
+      "n_passages": 121,
+      "mean_max_sim_classical_b": 0.1159,
+      "mean_max_sim_late_c": 0.1694,
+      "frac_closer_to_late_c": 0.9669
+    },
+    "Apocalypse of Abraham": {
+      "n_passages": 31,
+      "mean_max_sim_classical_b": 0.1582,
+      "mean_max_sim_late_c": 0.182,
+      "frac_closer_to_late_c": 0.7097
+    },
+    "Ben Sira": {
+      "n_passages": 108,
+      "mean_max_sim_classical_b": 0.2292,
+      "mean_max_sim_late_c": 0.2389,
+      "frac_closer_to_late_c": 0.5741
+    },
+    "Book of Jubilees": {
+      "n_passages": 119,
+      "mean_max_sim_classical_b": 0.2369,
+      "mean_max_sim_late_c": 0.2603,
+      "frac_closer_to_late_c": 0.6723
+    },
+    "Book of Judith": {
+      "n_passages": 67,
+      "mean_max_sim_classical_b": 0.1911,
+      "mean_max_sim_late_c": 0.2007,
+      "frac_closer_to_late_c": 0.6418
+    },
+    "Book of Tobit": {
+      "n_passages": 37,
+      "mean_max_sim_classical_b": 0.1799,
+      "mean_max_sim_late_c": 0.1984,
+      "frac_closer_to_late_c": 0.5405
+    },
+    "Letter of Aristeas": {
+      "n_passages": 154,
+      "mean_max_sim_classical_b": 0.1748,
+      "mean_max_sim_late_c": 0.1978,
+      "frac_closer_to_late_c": 0.7468
+    },
+    "Testaments of the Twelve Patriarchs": {
+      "n_passages": 12,
+      "mean_max_sim_classical_b": 0.1467,
+      "mean_max_sim_late_c": 0.1857,
+      "frac_closer_to_late_c": 0.8333
+    },
+    "The Book of Maccabees I": {
+      "n_passages": 174,
+      "mean_max_sim_classical_b": 0.1675,
+      "mean_max_sim_late_c": 0.2153,
+      "frac_closer_to_late_c": 0.8103
+    },
+    "The Book of Maccabees II": {
+      "n_passages": 22,
+      "mean_max_sim_classical_b": 0.2247,
+      "mean_max_sim_late_c": 0.2483,
+      "frac_closer_to_late_c": 0.7273
+    },
+    "The Midrash of Philo": {
+      "n_passages": 209,
+      "mean_max_sim_classical_b": 0.1757,
+      "mean_max_sim_late_c": 0.1808,
+      "frac_closer_to_late_c": 0.5694
+    }
+  },
+  "top_source_bridge_pairs_in_top500": [
+    {
+      "second_temple": "The Book of Maccabees I",
+      "late_midrash": "Chronicles of Jerahmeel (Gaster, 1899)",
+      "count": 24
+    },
+    {
+      "second_temple": "The Book of Maccabees I",
+      "late_midrash": "Midrash Tehillim",
+      "count": 11
+    },
+    {
+      "second_temple": "The Midrash of Philo",
+      "late_midrash": "Pirkei DeRabbi Eliezer",
+      "count": 8
+    },
+    {
+      "second_temple": "2 Enoch",
+      "late_midrash": "Pirkei DeRabbi Eliezer",
+      "count": 7
+    },
+    {
+      "second_temple": "Apocalypse of Abraham",
+      "late_midrash": "Pirkei DeRabbi Eliezer",
+      "count": 6
+    },
+    {
+      "second_temple": "Ben Sira",
+      "late_midrash": "Midrash Tehillim",
+      "count": 5
+    },
+    {
+      "second_temple": "The Book of Maccabees I",
+      "late_midrash": "Midrash Tanchuma Buber, Kedoshim",
+      "count": 5
+    },
+    {
+      "second_temple": "Letter of Aristeas",
+      "late_midrash": "Pirkei DeRabbi Eliezer",
+      "count": 5
+    },
+    {
+      "second_temple": "Book of Jubilees",
+      "late_midrash": "Midrash Aggadah",
+      "count": 4
+    },
+    {
+      "second_temple": "The Book of Maccabees I",
+      "late_midrash": "Otzar Midrashim (Eisenstein)",
+      "count": 4
+    },
+    {
+      "second_temple": "Antiquities of the Jews (Josephus)",
+      "late_midrash": "Chronicles of Jerahmeel (Gaster, 1899)",
+      "count": 3
+    },
+    {
+      "second_temple": "Letter of Aristeas",
+      "late_midrash": "Midrash Tehillim",
+      "count": 3
+    },
+    {
+      "second_temple": "Life of Adam and Eve",
+      "late_midrash": "Pirkei DeRabbi Eliezer",
+      "count": 3
+    },
+    {
+      "second_temple": "Book of Jubilees",
+      "late_midrash": "Midrash Tehillim",
+      "count": 2
+    },
+    {
+      "second_temple": "Book of Tobit",
+      "late_midrash": "Midrash Tanchuma Buber, Beha'alotcha",
+      "count": 2
+    },
+    {
+      "second_temple": "Book of Judith",
+      "late_midrash": "Book of Jasher",
+      "count": 2
+    },
+    {
+      "second_temple": "The Midrash of Philo",
+      "late_midrash": "Midrash Tanchuma Buber, Vayakhel",
+      "count": 2
+    },
+    {
+      "second_temple": "The Book of Maccabees I",
+      "late_midrash": "Pirkei DeRabbi Eliezer",
+      "count": 2
+    },
+    {
+      "second_temple": "Ben Sira",
+      "late_midrash": "Midrash Aggadah",
+      "count": 2
+    },
+    {
+      "second_temple": "Book of Tobit",
+      "late_midrash": "Book of Jasher",
+      "count": 2
+    }
+  ]
+}

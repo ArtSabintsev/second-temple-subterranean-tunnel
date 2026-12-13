@@ -1,0 +1,542 @@
+[
+  {
+    "candidate_id": "GP-001",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Unrelated creation-to-eternity wording across distinct themes",
+    "analysis": "Jubilees 1:26-28 commands Moses and the angel to record history from creation to the eternal sanctuary on Zion, whereas Midrash Tehillim 90:7 discusses repentance and Torah preceding creation by 2,000 years (a classical motif already in b. Pesachim 54a and Bereshit Rabbah 8:2). The overlap is purely coincidental sharing of the common terms 'creation' and 'eternity'."
+  },
+  {
+    "candidate_id": "GP-002",
+    "verdict": "KNOWN_DIRECT_RECEPTION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Lysias and Antiochus war elephants in Hasmonean history",
+    "analysis": "Chronicles of Jerahmeel XCV directly incorporates the medieval Sefer Josippon account of Antiochus Eupator and Lysias's campaign with war elephants, which itself directly derives from Latin 1-2 Maccabees and Josephus. This is a well-known direct medieval historiographical reception rather than an independent subterranean survival."
+  },
+  {
+    "candidate_id": "GP-003",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Shared biblical Rephaim and Ashtaroth-Karnaim vocabulary",
+    "analysis": "Both Jubilees 29:9-10 and Midrash Aggadah Deut 3:11 independently draw on biblical Deuteronomy 3:11 and Genesis 14:5 for the Rephaim, Ashtaroth-Karnaim, and nine-cubit giant stature. Midrash Aggadah's extra-biblical identification of Og as the escaped 'palit' of Gen 14:13 is absent from Jubilees and already attested in Bereshit Rabbah 42:8 and b. Niddah 61a."
+  },
+  {
+    "candidate_id": "GP-004",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Coincidental English overlap on wages and others",
+    "analysis": "Tobit 2:11-14 narrates Hannah receiving a goat kid as weaving wages, while Midrash Tanchuma Buber Beha'alotcha 28:1 presents a royal orchard-guard parable illustrating Num 11:17. The passages share zero thematic or exegetical connection beyond the mundane words 'wages' and 'others'."
+  },
+  {
+    "candidate_id": "GP-005",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Shared biblical sea monsters and depths phrasing",
+    "analysis": "Jubilees 2:11 paraphrases Genesis 1:21 on fifth-day sea monsters in the depths as the first flesh created, while Midrash Tehillim 148:2 expounds Psalm 148:7 on why sea monsters praise God first. Both simply draw on standard biblical vocabulary ('great sea monsters', 'depths') with no shared extra-biblical motif."
+  },
+  {
+    "candidate_id": "GP-006",
+    "verdict": "KNOWN_DIRECT_RECEPTION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Demetrius killing Antiochus and Lysias with Alcimus",
+    "analysis": "Chronicles of Jerahmeel XCIX reproduces Sefer Josippon's direct medieval adaptation of 1 Maccabees 7 / 2 Maccabees 14 and Josephus (Demetrius's accession, the deaths of Antiochus Eupator and Lysias, and Alcimus's accusation). This is a direct medieval literary incorporation, not a subterranean gap."
+  },
+  {
+    "candidate_id": "GP-007",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Unrelated passages sharing biblical noun Sheol",
+    "analysis": "Ben Sira 14:12-16 offers a carpe diem wisdom maxim noting there is no luxury in Sheol (itself cited in b. Eruvin 54a), whereas Midrash Tanchuma Buber Vayigash 10:2 interprets Jacob's 'down to Sheol' (Gen 37:35) as fear of dying in both worlds. The match rests solely on the common biblical term 'Sheol'."
+  },
+  {
+    "candidate_id": "GP-008",
+    "verdict": "KNOWN_DIRECT_RECEPTION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Lysias dispatching Nicanor and Gorgias against Judah",
+    "analysis": "Chronicles of Jerahmeel XCII directly reproduces Sefer Josippon's medieval Hebrew retelling of 1 Maccabees 3-4 (Apollonius, Seron, Lysias, Nicanor, and Gorgias), which derives directly from Latin Maccabees and Josephus. It represents known medieval historiographical reception."
+  },
+  {
+    "candidate_id": "GP-009",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Different Antiochus and Alexander rulers conflated lexically",
+    "analysis": "1 Maccabees 11:39-41 refers to Tryphon raising Antiochus VI, the young son of Alexander Balas, whereas Megillat Antiochus introduces Antiochus IV Epiphanes as unmatched since Alexander the Great. Even the historical figures are different, making the overlap purely a shared Hellenistic dynastic-name collision."
+  },
+  {
+    "candidate_id": "GP-010",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Unrelated temple veil and Sarah eye-veil wording",
+    "analysis": "1 Maccabees 1:21-24 describes Antiochus IV plundering the Temple veil and hidden treasures, while Targum Pseudo-Jonathan Gen 20:16 renders biblical 'kesut einayim' as a veil of the eyes because Sarah was hidden from Abraham. The overlap consists solely of two unrelated ordinary English words ('veil', 'hidden')."
+  },
+  {
+    "candidate_id": "GP-011",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Biblical metallic testing commonplace for human affliction",
+    "analysis": "Ben Sira 2:5 and Midrash Tehillim 143:2 independently invoke the ubiquitous biblical metaphor of testing humans like gold or silver in fire (Prov 17:3, Ps 66:10, Zech 13:9). No distinctive extra-biblical motif is shared, and 'humanity' is merely a modern translator's generic rendering."
+  },
+  {
+    "candidate_id": "GP-012",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Different Antiochus kings and mundane verb obtained",
+    "analysis": "1 Maccabees 15:9-12 recounts Antiochus VII Sidetes pursuing Tryphon to Dora, whereas Chronicles of Jerahmeel LXXXVII narrates Ptolemy's Septuagint translation and mentions Eleazar's later martyrdom under Antiochus IV. They are unrelated episodes colliding solely on the dynastic name 'Antiochus' and the common verb 'obtained'."
+  },
+  {
+    "candidate_id": "GP-013",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Unrelated Greco-Macedonian names Philip and Antiochus",
+    "analysis": "1 Maccabees 6:55 mentions Philip the regent of Antiochus V, whereas Midrash Tehillim 9:9 lists eponymous city-founders (Philip/Philia, Antiochus/Antioch) and a dialogue between a Roman official named Philip and R. Eliezer on Mal 1:4. The match is pure proper-name coincidence."
+  },
+  {
+    "candidate_id": "GP-014",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Unrelated Cain offering and Moses Sinai episodes",
+    "analysis": "Philo (QG I.64) examines why LXX Gen 4:7 faults Cain for not dividing rightly, while Pirkei DeRabbi Eliezer 41:10 recounts Moses adding an extra day of abstinence before Sinai with God's approval (already classical in b. Shabbat 87a). The overlap is solely three generic English words ('rightly', 'approved', 'added')."
+  },
+  {
+    "candidate_id": "GP-015",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Unrelated twofold circumcision allegory and twofold blood",
+    "analysis": "Philo (QG III.46) allegorizes a 'twofold circumcision' of flesh and intellect, whereas Pirkei DeRabbi Eliezer 29:11 expounds the plural 'damayikh' (Ezek 16:6) as the 'twofold blood' of circumcision and the Paschal lamb (already classical in Mekhilta de-Rabbi Yishmael Pischa 5). The motifs are wholly distinct despite sharing 'twofold' and 'circumcision'."
+  },
+  {
+    "candidate_id": "GP-016",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Coincidental overlap of regional names Judea Galilee",
+    "analysis": "1 Maccabees 12:45-48 narrates Jonathan's troop deployments in Judea and Galilee, while Midrash Tanchuma Buber Kedoshim 6:1 uses a parable of two vineyard owners in Judea and Galilee to illustrate Shema observance. The pairing is purely geographical-name coincidence."
+  },
+  {
+    "candidate_id": "GP-017",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Sealing primordial depths versus shutting Noah's ark",
+    "analysis": "Prayer of Manasseh 1:3 praises God for closing and sealing the primordial abyss with His Name (a cosmic-sealing motif attested classically in b. Sukkah 53a-b), whereas Pirkei DeRabbi Eliezer 23:5 merely paraphrases Gen 7:16 as God closing and sealing Noah's ark gate with His hand. They share only the generic verb pair 'closed and sealed'."
+  },
+  {
+    "candidate_id": "GP-018",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Coincidental lexical overlap on mistakes and replied",
+    "analysis": "Letter of Aristeas 266 discusses rhetorical persuasion by showing an opponent's mistakes, while Midrash Tehillim 7:18 depicts David confessing unwitting errors (Ps 19:13) and recounting his escape from Saul. There is no thematic or exegetical connection whatsoever."
+  },
+  {
+    "candidate_id": "GP-019",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "English homonymy between moral virtue and merit",
+    "analysis": "Philo (QG I.97) treats moral virtue (arete) as Noah's true offspring, whereas Midrash Tanchuma Buber Devarim 5:1 asks 'by virtue of what?' (translating Hebrew bi-zekhut, 'by the merit of') before narrating Sihon's downfall. The match is pure English translation homonymy."
+  },
+  {
+    "candidate_id": "GP-020",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Different Arpachshad figures in Judith and Genesis",
+    "analysis": "Judith 1:13-15 describes Nebuchadnezzar defeating a fictional Median king named Arpachshad, whereas Book of Jasher 7 simply paraphrases the biblical Table of Nations (Gen 10) where Arpachshad is Shem's son. The overlap is purely a proper-name collision with biblical Gen 10."
+  },
+  {
+    "candidate_id": "GP-021",
+    "verdict": "CLASSICAL_ATTESTED_FALSE_GAP",
+    "classical_counter_citation": "b. Bava Metzia 86b; Bereshit Rabbah 50:2",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Archangel Raphael assigned specifically to heal humans",
+    "analysis": "Both Tobit 12:14-15 and Midrash Aggadah Gen 18:2 share the genuine extra-biblical motif of the archangel Raphael functioning as God's designated healer (playing on Hebrew rafa'). However, there is no 700-year gap: Raphael's exact healing mission to Abraham is famously attested in classical rabbinic literature in b. Bava Metzia 86b and Bereshit Rabbah 50:2."
+  },
+  {
+    "candidate_id": "GP-022",
+    "verdict": "CLASSICAL_ATTESTED_FALSE_GAP",
+    "classical_counter_citation": "y. Rosh Hashanah 2:4-5 (58a); b. Sanhedrin 91b; b. Bava Batra 25a-b; Vayikra Rabbah 31:9",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Solar east-west portals, nocturnal course, and worship",
+    "analysis": "Although 2 Enoch 11-17 and Pirkei DeRabbi Eliezer 6:12 share striking Enochic solar cosmology (paired east-west apertures, seasonal circuits, western worship, solar chariot), every core element of PRE 6:12 is already explicitly attested in classical rabbinic literature. Specifically, y. Rosh Hashanah 2:4-5 (58a) already transmits the 365 solar windows (182 east, 182 west, and 1 central creation-day window) with Eccl 1:6, while b. Sanhedrin 91b and b. Bava Batra 25a-b attest the sun bowing in the west before the Shekhinah and Vayikra Rabbah 31:9 attests the solar chariot."
+  },
+  {
+    "candidate_id": "GP-023",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Hasmonean Simon wearing gold versus Rabbi Simon",
+    "analysis": "1 Maccabees 14:43-47 decrees that Simon Maccabeus shall wear purple and gold, whereas Midrash Tanchuma Buber Emor 13:3 quotes R. Judah bar Simon saying God did not ask Israel to wear themselves out hunting wild beasts. The match is pure homonymy on 'Simon' and 'wear'."
+  },
+  {
+    "candidate_id": "GP-024",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Independent biblical references to Phinehas's zeal",
+    "analysis": "1 Maccabees 2:24-27 compares Mattathias's zeal to Phinehas's biblical act in Numbers 25:11, while Pirkei DeRabbi Eliezer 29:17 identifies Elijah with Phinehas via Num 25:11 and 1 Kgs 19:10. Because 1 Maccabees lacks the Phinehas-as-Elijah motif altogether, the overlap is solely biblical zeal language from Num 25:11."
+  },
+  {
+    "candidate_id": "GP-025",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Archaic English overlap on wheresoever and ruled",
+    "analysis": "1 Maccabees 6:35-37 describes Indian mahouts ruling Seleucid war elephants, whereas Pirkei DeRabbi Eliezer 11:17 lists cosmocratic kings quoting Dan 2:38 ('wheresoever the children of men dwell'). The passages are wholly unrelated beyond archaic KJV-style vocabulary."
+  },
+  {
+    "candidate_id": "GP-026",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Generic biblical testing theme in unrelated contexts",
+    "analysis": "Judith 8:24-26 recalls God's trials of Abraham, Isaac, and Jacob under Laban, whereas Midrash Tanchuma Buber Shemot 10:2 expounds Ps 11:5 to show God tested David, Amos, and Moses through shepherding. Judith does not share the prophetic shepherding-test motif, reducing the match to generic biblical 'test' terminology."
+  },
+  {
+    "candidate_id": "GP-027",
+    "verdict": "FOOTNOTE_CONTAMINATION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Box 1918 Genesis footnotes contaminating Apocalypse of Abraham",
+    "analysis": "The Apocalypse of Abraham XXI chunk embeds extensive OCR'd footnotes from G. H. Box (1918), which directly supply the matched citation term 'gen' ('Cf. Gen. xv. 5', 'Cf. Gen. xviii. 27') matching Friedlander's Genesis citations in PRE 20:3. Moreover, 'lower regions' denotes the underworld Abyss in ApocAb XXI versus the earthly realm (tachtonim) in PRE 20:3."
+  },
+  {
+    "candidate_id": "GP-028",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Unrelated Archangel Michael narratives sharing word hour",
+    "analysis": "Vita Adae 45-51 depicts Michael taking charge of Adam's soul at the hour of his death, whereas Pirkei DeRabbi Eliezer 27:2 identifies Michael as the 'palit' of Gen 14:13 who escaped Sammael's fall. Beyond the biblical/classical archangel name Michael and the generic noun 'hour', the stories share nothing."
+  },
+  {
+    "candidate_id": "GP-029",
+    "verdict": "FOOTNOTE_CONTAMINATION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Box 1918 footnote explicitly quoting Pirkei DeRabbi Eliezer",
+    "analysis": "Every matched term ('sammael', 'mounted rode', 'camel', 'descended', 'gen') comes verbatim from G. H. Box's 1918 commentary footnote embedded inside Apocalypse of Abraham XXIV, which explicitly cites and paraphrases Friedlander's translation of Pirkei DeRabbi Eliezer 13-14. This is a textbook artifact of uncleaned scholarly apparatus."
+  },
+  {
+    "candidate_id": "GP-030",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Temple drainage versus Noah's Ark interior plumbing",
+    "analysis": "Letter of Aristeas 89 describes underground cisterns and pipes washing sacrificial blood from the Jerusalem Temple floor, whereas Pirkei DeRabbi Eliezer 23:1 describes water cisterns, pipes, and three floors inside Noah's Ark. The match is merely shared architectural and plumbing vocabulary applied to unrelated structures."
+  },
+  {
+    "candidate_id": "GP-031",
+    "verdict": "SURVIVING_GHOST_PARALLEL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "SUBTERRANEAN_JEWISH",
+    "hebrew_aramaic_peg": "Four angelic camps around the central Shekhinah (Michael right, Gabriel left, Uriel before, Raphael behind) mapped onto Israel's four tribal camps of Numbers 2, Ps 104:4, and the Pargod",
+    "motif_summary": "Four-archangel tetrad Michael Gabriel Uriel Raphael around Throne",
+    "analysis": "Apocalypse of Moses 40:2 (alongside 1 Enoch 9:1, 40:9) and Pirkei DeRabbi Eliezer 4:3 preserve the exact four-archangel tetrad Michael, Gabriel, Uriel, and Raphael in identical order serving God's heavenly court. Classical rabbinic literature knows only the triad Michael, Gabriel, and Raphael (b. Bava Metzia 86b; Bereshit Rabbah 48:9, 50:2) and completely omits the archangel Uriel, whereas Jewish Aramaic incantation bowls and Hekhalot/Bedtime Shema traditions confirm continuous subterranean Jewish transmission across the gap."
+  },
+  {
+    "candidate_id": "GP-032",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Direct independent paraphrases of biblical Exodus 2:3",
+    "analysis": "Both Jubilees 47:3-4 and Targum Pseudo-Jonathan Exod 2:3 directly paraphrase biblical Exodus 2:3, matching on the biblical terms 'bank' and 'placed'. Their sole shared minor inference—that Egyptians discovered Moses after three months—is both contextually obvious from Exod 2:3 and already elaborated in b. Sotah 12a, while Jubilees' distinctive details (seven days, Miriam warding off birds) are absent from TgPsJ."
+  },
+  {
+    "candidate_id": "GP-033",
+    "verdict": "FOOTNOTE_CONTAMINATION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Modern Ben Sira translator gloss supplying matched terms",
+    "analysis": "All three matched terms ('others act', 'act', 'others') derive exclusively from a modern bracketed translator commentary ('[Interpretation: someone who is careless of others, will act without regard to your needs.]') embedded inside Ben Sira 8:24. The underlying passages (wisdom caution vs. Midrash Aggadah Lev 26:15, itself classical in Sifra Bechukotai 2:3) are completely unrelated."
+  },
+  {
+    "candidate_id": "GP-034",
+    "verdict": "FOOTNOTE_CONTAMINATION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Box 1918 Ezekiel citations contaminating Apocalypse of Abraham",
+    "analysis": "The shared terms ('ezek', 'ezek ezek', 'text') are generated entirely by G. H. Box's 1918 footnotes embedded in Apocalypse of Abraham XVIII citing Ezekiel and discussing the 'text', colliding with Friedlander's Ezek 47 citations in PRE 51:11. The actual contents (heavenly throne of fire vs. eschatological healing river) share no motif."
+  },
+  {
+    "candidate_id": "GP-035",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Coincidental English idiom misfortune has befallen",
+    "analysis": "Letter of Aristeas 317 recounts the poet Theodektes being struck blind for dramatizing Scripture, while Pirkei DeRabbi Eliezer 10:5 paraphrases Jonah 1:12-13 as sailors cast Jonah overboard. The match rests solely on the idiomatic English translation phrase 'misfortune [had/has] befallen'."
+  },
+  {
+    "candidate_id": "GP-036",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Unrelated chastity admonition and Sodomite king etymology",
+    "analysis": "Jubilees 25:6-8 depicts Jacob assuring Rebecca that he guarded himself from fornication, whereas Targum Pseudo-Jonathan Gen 14:2 offers a midrashic etymology of King Shemeber of Zeboim (classical in Bereshit Rabbah 42:5). The passages share only two generic moral terms ('fornication', 'corrupted')."
+  },
+  {
+    "candidate_id": "GP-037",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Coincidental lexical match on arrived and outside",
+    "analysis": "Judith 13:1 narrates Bagoas shutting Holofernes's tent from the outside at evening, while Midrash Tanchuma Buber Miketz 3:1 explains why Pharaoh's cupbearer forgot Joseph (Gen 40:23). The overlap consists solely of the mundane English words 'arrived' and 'outside'."
+  },
+  {
+    "candidate_id": "GP-038",
+    "verdict": "KNOWN_DIRECT_RECEPTION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Medieval Hebrew Testament of Naphtali in Jerahmeel",
+    "analysis": "Chronicles of Jerahmeel XXXVIII directly incorporates the medieval Hebrew Testament of Naphtali, a known medieval Hebrew recension/reworking of the Testament of Naphtali sharing the winged-bull and pilotless-ship visions of T. Naph. 5-6. The additional shared organ terms ('windpipe', 'lungs', 'spleen', 'liver') reflect the classical baraita of b. Berakhot 61a interpolated into Hebrew T. Naph. and appended in Charles's edition."
+  },
+  {
+    "candidate_id": "GP-039",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Dietary law allegory versus four exalted creatures",
+    "analysis": "Letter of Aristeas 150 allegorizes biblical dietary laws for clean animals, whereas Midrash Tehillim 103:12 transmits the classical dictum of the four proudest creatures (lion, ox, eagle, man, already in b. Chagigah 13b). They collide solely on the generic words 'rules' and 'animals'."
+  },
+  {
+    "candidate_id": "GP-040",
+    "verdict": "FOOTNOTE_CONTAMINATION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Box 1918 footnotes injecting Sammael into Apocalypse of Abraham",
+    "analysis": "Apocalypse of Abraham XIII narrates the unclean bird Azazel descending on Abraham's covenant sacrifice (Gen 15:11), completely unrelated to Eve conceiving Cain by Sammael in PRE 21:3. Every matched term ('sammael', 'gen', 'heavenly beings', 'earthly', 'permitted') is injected by G. H. Box's 1918 commentary footnotes embedded in the digitized text."
+  },
+  {
+    "candidate_id": "GP-041",
+    "verdict": "FOOTNOTE_CONTAMINATION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Box 1918 Genesis footnotes atop plain Genesis 15:1",
+    "analysis": "The matched terms ('gen', 'revelation') originate from G. H. Box's 1918 footnotes ('Cf. Gen. xv. 1', 'cf. Gen. i. 1 f.') embedded in Apocalypse of Abraham IX rather than the pseudepigraphon itself. The underlying overlap between ApocAb IX and PRE 28:1 is merely independent expansion of biblical Genesis 15:1 ('Fear not... I am thy shield')."
+  },
+  {
+    "candidate_id": "GP-042",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Unrelated English senses of entreat and reject",
+    "analysis": "Ben Sira 7:19-20 advises not to reject a wise wife or 'evil entreat' (mistreat) a faithful servant, whereas Midrash Tanchuma Buber Ki Tisa 14:2 expounds Ps 77:8 and 77:11 on entreating God in prayer lest He reject Israel. The overlap is pure English lexical homonymy (plus the parenthetical gloss '(or Reject)')."
+  },
+  {
+    "candidate_id": "GP-043",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Coincidental verb pull across altar and cow parable",
+    "analysis": "1 Maccabees 4:44-45 recounts pulling down the profaned Temple altar, while Midrash Tehillim 105:5 cites the classical parable of pulling a calf so the cow follows to the yoke (Bereshit Rabbah 86:2; b. Shabbat 89b). They share nothing beyond the verb 'pull/pulled'."
+  },
+  {
+    "candidate_id": "GP-044",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Unrelated Genesis exegeses sharing common noun gift",
+    "analysis": "Philo (QG I.62) distinguishes a divided sacrifice from Abel's undivided free gift in Gen 4:4, while Midrash Tanchuma Buber Sh'lach 3:1 compares God's land promise to Abraham (Gen 13:15-17) to a king's gift to a deceased friend's son. The overlap is solely the ordinary word 'gift' and Genesis citations."
+  },
+  {
+    "candidate_id": "GP-045",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Coincidental English match on ill and healing",
+    "analysis": "Ben Sira 3:26-28 warns that a hard heart fares ill and a scorner's stroke has no healing, whereas Pirkei DeRabbi Eliezer 51:13 expounds Ezek 47:9,12 on healing waters and leaves (with R. Yochanan's laxative gloss from b. Menachot 98a). The match is merely unrelated English usage of 'ill' and 'healing'."
+  },
+  {
+    "candidate_id": "GP-046",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Unrelated festival laws sharing festival and during",
+    "analysis": "Jubilees 49:22-50:1 summarizes the seven-day Festival of Unleavened Bread and Sabbath statutes, whereas Midrash Aggadah Deut 18:7 states that priestly watches share equally in festival offerings (already classical in m. Sukkah 5:7 and Sifrei Devarim 169). The match rests solely on the generic words 'festival' and 'during'."
+  },
+  {
+    "candidate_id": "GP-047",
+    "verdict": "SURVIVING_GHOST_PARALLEL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "INDETERMINATE",
+    "hebrew_aramaic_peg": "Hebrew wordplay reading 'ha-adam' in m. Avot 4:21 ('Envy, cupidity, and ambition remove Adam from the world') as primeval Adam, joined to Gen 2:20 and Sammael (PRE 13:2)",
+    "motif_summary": "Angelic envy of Adam motivating serpent fall conspiracy",
+    "analysis": "Apocalypse of Moses 15-17 (with Vita 12-16; Wis 2:24) and Pirkei DeRabbi Eliezer 13:1-2 share the extra-biblical motif of angelic/Satanic envy of Adam motivating a deliberate conspiracy to engineer his fall via the serpent—a motif absent from classical rabbinic literature, which attributes the temptation strictly to the serpent's own lust or envy (Bereshit Rabbah 18:6; b. Sotah 9b; b. Sanhedrin 59b) while keeping the angelic naming-test defeat (Gen. R. 17:4; b. Sanh. 38b) separate. Transmission remains indeterminate: PRE's Hebrew m. Avot 4:21 pun, Jewish angelic name Sammael, and omission of the bowing-to-Adam motif fit subterranean Jewish continuity, yet 8th-century Syriac/Islamic contact (Cave of Treasures; Qur'an 2:30-36) is an equally live scholarly hypothesis."
+  },
+  {
+    "candidate_id": "GP-048",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "English homonymy between Philo virtue and Tanchuma merit",
+    "analysis": "Philo (QG I.51) contrasts heavenly virtue (arete) with earthly pleasure in Adam's fall, whereas Midrash Tanchuma Buber Vayakhel 2:1 asks 'by virtue of what' (Hebrew bi-zekhut) heaven and earth endure via an 'eleh' wordplay. This is pure English translation homonymy on 'virtue' and 'gives'."
+  },
+  {
+    "candidate_id": "GP-049",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Different Reuel characters in Tobit and Exodus",
+    "analysis": "Tobit 7:1-11 features Raguel/Reuel, Sarah's father in Ecbatana, whereas Book of Jasher 82 retells Exodus 18 featuring Reuel/Jethro, Moses's Midianite father-in-law. The match is solely a collision on the biblical proper name 'Reuel'."
+  },
+  {
+    "candidate_id": "GP-050",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Unrelated Flood exegeses sharing human and bad",
+    "analysis": "Philo (QG I.88-89) allegorizes Shem, Ham, and Japheth as good, bad, and indifferent, whereas Midrash Tanchuma Buber Noach 4:1 transmits the classical debate of R. Judah and R. Nehemiah on 'vayyinachem' in Gen 6:6 (already in Bereshit Rabbah 27:4). The pairing is pure lexical coincidence on 'human' and 'bad'."
+  },
+  {
+    "candidate_id": "GP-051",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Generic Genesis creation of animals vocabulary overlap",
+    "analysis": "Philo (QG I.19) asks why animal creation is repeated in Gen 2:19 after Gen 1, while Pirkei DeRabbi Eliezer 11:1 summarizes sixth-day animal creation alongside kosher signs and prohibited animal parts. They share only generic biblical topic words ('creation', 'animals')."
+  },
+  {
+    "candidate_id": "GP-052",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Esau not learning writing versus Rebecca's righteousness",
+    "analysis": "Jubilees 19:14 contrasts Jacob learning to write with Esau learning war and fierce deeds, whereas Midrash Aggadah Gen 25:20 praises Rebecca for not learning the wicked deeds of Bethuel and Laban (already classical in Bereshit Rabbah 63:4). The overlap is purely coincidental on 'Rebecca', 'learn', and 'deeds'."
+  },
+  {
+    "candidate_id": "GP-053",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "English homonymy on noun use across unrelated texts",
+    "analysis": "Philo (QG I.9) explains philosophically that Eden's fruit was created for 'use', whereas Midrash Tanchuma Buber Bamidbar 26:1 lists four lexical meanings ('uses') of the Hebrew root P-Q-D. The match is entirely an artifact of the English word 'use'."
+  },
+  {
+    "candidate_id": "GP-054",
+    "verdict": "FOOTNOTE_CONTAMINATION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Sefaria scraped grammatical footnotes in Devarim Rabbah",
+    "analysis": "All three matched terms ('plural genesis', 'plural', 'singular') are driven by scraped Sefaria footnote annotations ('20Singular', '21Plural', etc.) embedded inside the English text of Devarim Rabbah 2:13. Furthermore, the passages address completely different verses (LXX Gen 2:16-17 vs. Gen 1:1, 26 and Deut 4:7), and R. Simlai's polemic against the minim is already classical in y. Berakhot 9:1 (12d-13a) and Bereshit Rabbah 8:9."
+  },
+  {
+    "candidate_id": "GP-055",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Coincidental English words showed and during",
+    "analysis": "2 Baruch 1-5 announces Jerusalem's imminent Babylonian destruction, whereas Targum Sheni on Esther 1:4 describes Ahasuerus displaying six treasuries of Temple vessels daily during his banquet (classical in b. Megillah 12a and Esther Rabbah 2:1). They share only the generic words 'showed' and 'during'."
+  },
+  {
+    "candidate_id": "GP-056",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Angel descending to Temple versus dew descending on manna",
+    "analysis": "2 Baruch 6-8 depicts an angel descending into the Holy of Holies to commit the Temple vessels to the earth, whereas Midrash Aggadah Num 11:9 describes dew descending beneath and above the manna (already classical in Mekhilta de-Rabbi Yishmael Vayassa 3 and b. Yoma 75b). The match rests solely on the verb 'descend'."
+  },
+  {
+    "candidate_id": "GP-057",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Bright translation site versus Joseph's glorious diadem",
+    "analysis": "Letter of Aristeas 307 praises the quiet and brightness of the translators' quarters on Pharos, while Targum Pseudo-Jonathan Gen 49:26 blesses Joseph with a diadem and 'the brightness of the glory of his brethren'. The overlap is purely coincidental on 'brightness' and 'form'."
+  },
+  {
+    "candidate_id": "GP-058",
+    "verdict": "CLASSICAL_ATTESTED_FALSE_GAP",
+    "classical_counter_citation": "b. Chagigah 12b-13b; t. Berakhot 1:9; Bereshit Rabbah 65:21",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Cherubim and Seraphim praising around seventh-heaven Throne",
+    "analysis": "Both 2 Enoch 21-22 and Heikhalot Rabbati 26:3 unite Ezekiel's Cherubim and Isaiah's Seraphim around the Throne of Glory in heavenly song, but this synthesis is already explicitly attested in classical rabbinic literature in b. Chagigah 12b-13b (placing Ofannim, Seraphim, and Chayyot/Cherubim around the Throne in the seventh heaven Aravot) as well as the classical Qedushah traditions (t. Berakhot 1:9; Bereshit Rabbah 65:21). While Heikhalot Rabbati's sleepless day-and-night praise does echo Enochic mysticism against b. Chullin 91b's restricted angelic song, the matched Cherubim-Seraphim throne choir is not a 700-year gap."
+  },
+  {
+    "candidate_id": "GP-059",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "English homonymy on principal across unrelated Genesis texts",
+    "analysis": "Philo (QG I.7) calls life the 'principal part' of Adam's body in Gen 2:7, whereas Midrash Tanchuma Buber Vayetzei 15:1 plays on Gen 29:31 'aqarah' (barren) to call Rachel the 'iqqar' ('principal') of the house (already classical in Bereshit Rabbah 71:2). The overlap is purely English translation homonymy."
+  },
+  {
+    "candidate_id": "GP-060",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "hebrew_aramaic_peg": "none",
+    "motif_summary": "Rich wronging poor versus verbal ona'ah halakhah",
+    "analysis": "Ben Sira 13:3 warns that the rich wrong the poor with impunity, whereas Midrash Tanchuma Buber Vayera 32:1 opens with the classical Mishnah on verbal wronging (ona'at devarim, m. Bava Metzia 4:10) applied to Sarah in Gen 16:2. They collide solely on the generic English words 'wrong' and 'wronged'."
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "candidate_id": "GP-001",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Creation and eternity boilerplate",
+    "hostile_critique": "Jubilees 1 commissions Moses to record history until God dwells in Zion; Midrash Tehillim 90:7 is Amoraic comment on Psalm 90 about preexistent repentance and Torah. Shared vocabulary is biblical, and the two passages do not share an extra-biblical plot."
+  },
+  {
+    "candidate_id": "GP-002",
+    "verdict": "KNOWN_DIRECT_RECEPTION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "BACK_BORROWING_EXTERNAL",
+    "motif_summary": "Lysias, Eupator, and war elephants",
+    "hostile_critique": "Jerahmeel XCV is the medieval Hebrew Maccabean chronicle retelling Antiochus Eupator’s Lysias campaign, the same narrative stream as 1 Maccabees 3–6 via Yosippon and the Latin Bible. This is re-entry of a book rabbinic Judaism did not transmit, not a subterranean gap."
+  },
+  {
+    "candidate_id": "GP-003",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Rephaim at Ashteroth-karnaim",
+    "hostile_critique": "Both sides are glossing Genesis 14:5 and Deuteronomy 3; Jubilees’ cubit-heights and royal seats (Karnaim, Edrei, Misur, Beon) never appear in Midrash Aggadah. The midrash’s real point, Og as the palit of Genesis 14:13, is a different aggadah and is already in Genesis Rabbah 42:8."
+  },
+  {
+    "candidate_id": "GP-004",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Someone is paid wages",
+    "hostile_critique": "Tobit’s kid-wage quarrel between Tobias and Hannah has nothing to do with Tanchuma Buber’s king, orchard, and extra guards. The matcher hit the word wages and invented a parallel."
+  },
+  {
+    "candidate_id": "GP-005",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Day-five sea creatures",
+    "hostile_critique": "Jubilees 2:2 is a rewrite of Genesis 1:21. The cited Midrash Tehillim 148:2, as given, is a praise hierarchy of heavens and earth and does not even mention sea monsters."
+  },
+  {
+    "candidate_id": "GP-006",
+    "verdict": "KNOWN_DIRECT_RECEPTION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "BACK_BORROWING_EXTERNAL",
+    "motif_summary": "Demetrius kills Antiochus and Lysias",
+    "hostile_critique": "Jerahmeel XCIX reproduces 1 Maccabees 7: Alcimus the swine-eating priest denounces Judah to Demetrius after Antiochus and Lysias are killed. Same medieval Latin-to-Hebrew Maccabees pipeline as the rest of Jerahmeel’s Hasmonean block."
+  },
+  {
+    "candidate_id": "GP-007",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "The word Sheol",
+    "hostile_critique": "Ben Sira 14 is carpe diem: no luxury in Sheol, so enjoy your goods. Tanchuma Buber on Genesis 37:35 has Jacob fearing a wicked death in both worlds because one tribe seems lost. Shared lemma, opposite arguments."
+  },
+  {
+    "candidate_id": "GP-008",
+    "verdict": "KNOWN_DIRECT_RECEPTION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "BACK_BORROWING_EXTERNAL",
+    "motif_summary": "Judah’s early Greek campaigns",
+    "hostile_critique": "The printed snippet is the Apollonius fight (1 Maccabees 3:10–12), while the query window is Lysias appointing Nicanor and Gorgias (3:38); both sit inside Jerahmeel’s continuous Maccabees paraphrase. Document-level reception via the Yosippon/Vulgate channel still holds, and the aligner merely sliced the wrong paragraph."
+  },
+  {
+    "candidate_id": "GP-009",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Kings named Alexander and Antiochus",
+    "hostile_critique": "1 Maccabees 11 is Tryphon extracting Antiochus VI, son of Alexander Balas. Megillat Antiochus opens on Alexander the Great and Antiochus Epiphanes plus the legendary Bagris. Two different Antiochi and two different Alexanders; a name collision is not reception of this pericope."
+  },
+  {
+    "candidate_id": "GP-010",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Veil and something hidden",
+    "hostile_critique": "1 Maccabees 1:21–23 is Antiochus stripping the Temple parochet and treasury. Targum Pseudo-Jonathan to Genesis 20:16 is the kesut einayim given for Sarah’s one hidden night with Abimelech. Homonyms, not a motif."
+  },
+  {
+    "candidate_id": "GP-011",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Metal-refining metaphor for human testing",
+    "hostile_critique": "Sirach 2:5 restates a biblical cliché (Ps 66:10, Prov 17:3, Zech 13:9, Isa 48:10); Midrash Tehillim 143 simply quotes Psalm 66:10 and Nahum 1:12. There is no shared extra-biblical scene, only the English verbs 'tested' and a generic word for people."
+  },
+  {
+    "candidate_id": "GP-012",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "False join on the verb obtained",
+    "hostile_critique": "1 Maccabees 15:10 is Antiochus VII's campaign against Tryphon at Dora; Jerahmeel LXXXVII is the Aristeas legend of Ptolemy's library (Aristios and Andrios). The passages share no plot, and 'Antiochus' is not even in the Jerahmeel excerpt—retrieval noise, not the known Jerahmeel rendering of 1 Maccabees."
+  },
+  {
+    "candidate_id": "GP-013",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Shared names Philip and Antiochus",
+    "hostile_critique": "1 Maccabees 6 is the regent Philip whom Antiochus IV set over the boy Antiochus V. Midrash Tehillim 9:9 is an eponym list (Philip built Philia, Antiochus built Antioch, Alexander built Alexandria). Same famous names, opposite genres, no shared event."
+  },
+  {
+    "candidate_id": "GP-014",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Translator overlap rightly approved added",
+    "hostile_critique": "Philo is solving Genesis 4:7 (Cain did not 'divide rightly'). Pirkei de-Rabbi Eliezer 41 is Moses adding a day of separation before Sinai and God endorsing it. The overlap is Yonge/Friedlander English ('rightly', 'approved', 'added'), not a motif."
+  },
+  {
+    "candidate_id": "GP-015",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "False friend twofold plus circumcision",
+    "hostile_critique": "Philo's 'twofold circumcision' is flesh versus intellect (Deut 10:16 allegory). PRE 29 expounds Ezekiel 16:6 as two bloods on the lintel, circumcision and the pesach. The English adjective 'twofold' glued two unrelated derashot; the two-bloods motif is not what Philo says."
+  },
+  {
+    "candidate_id": "GP-016",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Index ghost Judea and Galilee",
+    "hostile_critique": "1 Maccabees 12:49 is Jonathan's troop split between Judea and Galilee. Tanchuma Buber Kedoshim 6, including the Hebrew given, is the Shema's 248 words versus the limbs. The place-names are not in the midrash passage; this is a matcher collision."
+  },
+  {
+    "candidate_id": "GP-017",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Closed and sealed, different objects",
+    "hostile_critique": "Prayer of Manasseh seals the cosmic abyss; PRE 23 glosses Genesis 7:16, God shutting the ark door. Identical English verbs do not make a motif when the object, the verse, and the story are different."
+  },
+  {
+    "candidate_id": "GP-018",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Dialogue verbs mistakes and replied",
+    "hostile_critique": "Aristeas 266 is a court answer on rhetorical technique: expose an opponent's mistakes. Midrash Tehillim 7 is David's confession (Ps 19:13, Job 31) in a cave dialogue. 'Replied' and 'mistakes' are translation glue."
+  },
+  {
+    "candidate_id": "GP-019",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "English virtue for arete and zekhut",
+    "hostile_critique": "Philo means moral aretē standing in for offspring. The Tanchuma's בזכות התורה means 'by the merit of Torah' in a Sihon giant-legend. Rendering both as 'virtue' manufactured the hit; Noah's perfection and Sihon's fall are unrelated."
+  },
+  {
+    "candidate_id": "GP-020",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Biblical name Arpachshad in two books",
+    "hostile_critique": "Judith 1 has Nebuchadnezzar kill a Median king called Arphaxad at Ecbatana. Jasher 7 is a Genesis 10 table-of-nations expansion in which Arpachshad is Shem's son. A shared biblical proper noun plus the verb 'conquered' is not reception of Judith."
+  },
+  {
+    "candidate_id": "GP-021",
+    "verdict": "CLASSICAL_ATTESTED_FALSE_GAP",
+    "classical_counter_citation": "b. Bava Metzia 86b; Bereshit Rabbah 48:9",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Raphael assigned as healing angel",
+    "hostile_critique": "The excerpt of Tobit never has Raphael heal Abraham's circumcision; it only names the angel whose name already means 'God heals.' The three-way assignment Michael/tidings, Raphael/heal Abraham, Gabriel/Sodom is stated in so many words in Bavli Bava Metzia 86b and Genesis Rabbah, so the medieval Midrash Aggadah is copying Amoraic exegesis, not skipping seven centuries of silence."
+  },
+  {
+    "candidate_id": "GP-022",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Generic solar course vocabulary",
+    "hostile_critique": "2 Enoch's fourth heaven (wheels, star-retinue, six-winged escorts) is not Pirkei de-Rabbi Eliezer's tekufot, western Shekhinah, and ocean-setting. The hit is English verbs of motion ('goes,' 'rises,' 'turns,' 'quarter') that any sun-travel paragraph will share with Ecclesiastes 1 and Psalm 19."
+  },
+  {
+    "candidate_id": "GP-023",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Wear/Simon homograph collision",
+    "hostile_critique": "Simon Maccabee's purple and gold buckle has nothing to do with Rabbi Judah bar Simon, and English 'wear' is here the translation of להתעייף, 'wear yourselves out,' over sacrificial animals. This is a bilingual string collision, not a motif."
+  },
+  {
+    "candidate_id": "GP-024",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Biblical zeal and flight cliches",
+    "hostile_critique": "Mattathias reenacts Phinehas at Numbers 25; the PRE passage is a catena of biblical fugitives ending at Elijah on Horeb, whose 'zeal' is 1 Kings 19:10. No shared extra-biblical plot survives the quotations."
+  },
+  {
+    "candidate_id": "GP-025",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Wheresoever plus beasts word clash",
+    "hostile_critique": "Seleucid elephant crews in 1 Maccabees 6 are not Nebuchadnezzar's world-kingship. PRE is quoting Daniel 2:38 (misnumbered 2:88 in the translation) and Esther 1:1; 'wheresoever' and 'ruled' are the translator's English, not a parallel tradition."
+  },
+  {
+    "candidate_id": "GP-026",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "God tests the righteous slogan",
+    "hostile_critique": "Judith rehearses the biblical trials of Abraham, Isaac, and Jacob; the Tanchuma's point is a different derashah, that David, Amos, and Moses were vetted as shepherds (Psalm 11:5; 78:70). Shared use of בחן is scripture, not a skipped motif."
+  },
+  {
+    "candidate_id": "GP-027",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Lower regions English calque",
+    "hostile_critique": "Apocalypse of Abraham's 'lower regions' are the abyss and its torments; PRE's 'lower regions' are simply earth, where Adam kept the first Sabbath. The token 'gen' is a footnote cross-reference to Genesis, and Box's apparatus in the A dump does not quote this PRE passage."
+  },
+  {
+    "candidate_id": "GP-028",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Michael appears at an hour",
+    "hostile_critique": "Michael standing at Adam's deathbed is not Michael as the Palit of Genesis 14 whose wings Sammael grabbed. 'Michael' plus 'hour' will match half of late angelology; the narratives do not touch."
+  },
+  {
+    "candidate_id": "GP-029",
+    "verdict": "FOOTNOTE_CONTAMINATION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Box note imports Sammael legend",
+    "hostile_critique": "The Apocalypse narrative only reaches a 'cunning Adversary' and Cain before the dump switches into G. H. Box's 1918 apparatus ('Cf. Gen. rabba xx. 8'), which is where 'descended,' Sammael, and the camel-rider enter. The matcher scored the commentator's rabbinic quotation against Pirkei de-Rabbi Eliezer 13, not the pseudepigraphon."
+  },
+  {
+    "candidate_id": "GP-030",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Cisterns pipes and floors",
+    "hostile_critique": "Aristeas describes Herodian-era Temple drainage for sacrificial blood; PRE 23 is a fantastic room-count of Noah's ark. 'Cisterns,' 'pipes,' and 'floor' are ordinary building words with no shared extra-biblical story."
+  },
+  {
+    "candidate_id": "GP-031",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Angels at prayer versus throne camps",
+    "hostile_critique": "The Adam-death scene is the sun and moon blackened and interceding; PdRE 4 is Ps 104:4 plus Michael, Gabriel, Uriel, and Raphael in four camps. Those proper names are not even in the Second Temple excerpt, so this is a keyword collision, not a skipped motif."
+  },
+  {
+    "candidate_id": "GP-032",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Moses laid in a pitched ark",
+    "hostile_critique": "Both passages restate Exodus 2:3 (ark, pitch, reeds, riverbank). Jubilees' extras—seven days, night nursing, Miriam against the birds—are absent from the Targum sentence, so nothing extra-biblical is shared."
+  },
+  {
+    "candidate_id": "GP-033",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "English gloss colliding on act/others",
+    "hostile_critique": "Ben Sira 8 is ordinary advice about the hot-tempered and the fool; the overlap sits in bracketed modern '[Interpretation]' English, not in the sage. Midrash Aggadah's Sinai-escalation on Leviticus 26:15 is a different text and, incidentally, already Sifra Bechukotai's scheme."
+  },
+  {
+    "candidate_id": "GP-034",
+    "verdict": "FOOTNOTE_CONTAMINATION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Box apparatus versus Ezekiel's river",
+    "hostile_critique": "The 'Apocalypse of Abraham' string is G. H. Box 1918 critical debris: footnote numerals, 'S omits,' Revelation and Isaiah cross-references, and a synagogue-liturgy bracket. PdRE 51 is Ezekiel 47's healing river and fish like manna. No throne-of-fire motif is shared; the hit is apparatus noise."
+  },
+  {
+    "candidate_id": "GP-035",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Stock phrase misfortune had befallen",
+    "hostile_critique": "Aristeas's Theodektes cataract and PdRE's Jonah sailors share an English cliché, not a plot. Jonah 1 already has the sailors, the lots, and 'for my sake this tempest'; nothing from Aristeas survives the comparison."
+  },
+  {
+    "candidate_id": "GP-036",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Unrelated uses of sexual corruption",
+    "hostile_critique": "Jubilees 25 is Jacob's endogamy vow and Abraham's warning against lust. Pseudo-Jonathan on Genesis 14:2 is the name-midrash that Shemeber was a fornicator. Same vice-vocabulary, zero shared story; the king-etymologies are already Genesis Rabbah 42."
+  },
+  {
+    "candidate_id": "GP-037",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Coincidence of arrived and outside",
+    "hostile_critique": "Judith 13 shuts Holofernes' tent from the outside at evening. Tanchuma Buber Miketz is the cupbearer who speaks 'outside' and forgets Joseph until the appointed time arrives. Two function words, two unrelated narratives."
+  },
+  {
+    "candidate_id": "GP-038",
+    "verdict": "KNOWN_DIRECT_RECEPTION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "SUBTERRANEAN_JEWISH",
+    "motif_summary": "Hebrew Testament of Naphtali deathbed charge",
+    "hostile_critique": "Jerahmeel XXXVIII is the medieval Hebrew Testament of Naphtali itself, the same deathbed charge to his sons, not an independent echo that skipped the rabbis. That Hebrew Naphtali piece also sits in Moshe ha-Darshan; it is inner-Jewish reception of a Hebrew Naphtali apocryphon, which your own rubric already names."
+  },
+  {
+    "candidate_id": "GP-039",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Kashrut allegory versus merkavah faces",
+    "hostile_critique": "Aristeas allegorizes split hoofs as moral discrimination. Midrash Tehillim 103 places lion, ox, eagle, and man—the Ezekiel 1 faces—under the throne. 'Rules' and 'animals' do not make these one motif."
+  },
+  {
+    "candidate_id": "GP-040",
+    "verdict": "FOOTNOTE_CONTAMINATION",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Box notes versus Sammael fathering Cain",
+    "hostile_critique": "Apocalypse of Abraham XIII is Azazel's unclean bird on the Genesis 15 carcasses; the paste is again Box, with John 4, 1 Kings 19, and Philo stuffed into the paragraph. Sammael, heavenly beings, and earthly beings are PdRE 21's Cain-conception myth and are not in the ancient sentence. Pipeline ate the commentary."
+  },
+  {
+    "candidate_id": "GP-041",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Genesis 15 fear-not shield vision",
+    "hostile_critique": "Both passages are paraphrases of Genesis 15:1 and the covenant animals, plus Isaiah 41:8’s ‘friend.’ The Apocalypse’s extra-biblical items (double call, fire-food and wine fast, unveiling of ages) are absent from PRE 28, so the hit is the Hebrew Bible wearing two commentaries."
+  },
+  {
+    "candidate_id": "GP-042",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "English entreat and reject collision",
+    "hostile_critique": "Ben Sira’s maxims about not rejecting a wife and not abusing a servant share nothing with Tanchuma’s derashah of Psalm 77 חלותי / יזנח and Malachi 1:9. The overlap is the translator’s English, not a Hebrew motif."
+  },
+  {
+    "candidate_id": "GP-043",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "English verb pull in unrelated scenes",
+    "hostile_critique": "Judas dismantling the profaned altar and the cow-and-yoke mashal that drags Jacob after Joseph are unrelated stories. ‘Pull’ is an English lemma match and nothing more."
+  },
+  {
+    "candidate_id": "GP-044",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Generic English word gift",
+    "hostile_critique": "Philo’s Cain/Abel allegory (self-lover divides the offering; God-lover gives the whole) is not the king-and-gift mashal of Abraham’s land promise in Tanchuma Sh’lach. Only the noun ‘gift’ coincides."
+  },
+  {
+    "candidate_id": "GP-045",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Generic healing and illness diction",
+    "hostile_critique": "Ben Sira refuses to ‘heal’ a scorner’s blow; PRE 51 applies Ezekiel 47’s leaves and waters to eschatological cures and a laxative. Shared medical vocabulary is not a motif."
+  },
+  {
+    "candidate_id": "GP-046",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Festival-during n-gram accident",
+    "hostile_critique": "Jubilees 50 legislates seven days of unleavened bread; Midrash Aggadah Deut 18:7 restates the priestly-watch rule that festival offerings are shared by the mishmar on duty. ‘Festival during’ is a trigram collision between a calendar law and a cultic roster."
+  },
+  {
+    "candidate_id": "GP-047",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Eden creatures and paradise diction",
+    "hostile_critique": "The windows do not carry the same extra-biblical motif: Apocalypse of Moses has gendered lots and the devil coaching the serpent, while this PRE 13 slice is the angelic naming contest of Genesis 2:20. ‘Paradise’ and ‘creatures’ are Eden boilerplate, not a demonstrated parallel."
+  },
+  {
+    "candidate_id": "GP-048",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "False friend virtue versus zekhut",
+    "hostile_critique": "Philo’s aretē that immortalizes the soul is not Tanchuma’s בזכות (‘by virtue of’) chain from Genesis 2:4 to the tribal names. English ‘virtue’ and ‘gives’ glued a Stoic anthropology to a merit-of-Israel homily."
+  },
+  {
+    "candidate_id": "GP-049",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Two different men named Reuel",
+    "hostile_critique": "Tobit’s Reuel of Ecbatana, father of Sarah and burier of seven bridegrooms, is not Exodus’s Reuel/Jethro the Midianite. Jasher 82 retells the Sinai visit of Moses’ father-in-law; the shared string is a biblical personal name and a generic welcome."
+  },
+  {
+    "candidate_id": "GP-050",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Human and bad in flood context",
+    "hostile_critique": "Philo’s Stoic map Shem=good, Ham=bad, Japheth=indifferent is not the Judah/Nehemiah dispute over וינחם in Genesis 6:6. ‘Human’ and ‘bad’ sit in the same flood chapter and share no extra-biblical plot."
+  },
+  {
+    "candidate_id": "GP-051",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Animals created in Genesis narrative",
+    "hostile_critique": "Philo asks why Genesis 2:19 repeats animal creation after the six days; PRE 11 merely narrates sixth-day beasts, kosher signs, and sacrificial species. Shared vocabulary is the biblical creation story itself, with no common extra-biblical solution."
+  },
+  {
+    "candidate_id": "GP-052",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Learn and deeds near Rebecca",
+    "hostile_critique": "Jubilees contrasts literate tent-dwelling Jacob with Esau who never learned letters and whose deeds were fierce. Midrash Aggadah uses 'did not learn from their bad deeds' for Rebecca versus Bethuel and Laban. The English overlap is a keyword accident, not a motif."
+  },
+  {
+    "candidate_id": "GP-053",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "English word use matched twice",
+    "hostile_critique": "Philo's 'use' is Greek philosophical utility of fruit versus pleasure. Tanchuma Buber's יש פקידה means distinct semantic uses of the root PQD. A translation-token collision, nothing else."
+  },
+  {
+    "candidate_id": "GP-054",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Singular versus plural in Genesis",
+    "hostile_critique": "Philo's problem is Gen 2:16, singular permission to eat versus plural prohibition. Devarim Rabbah 2:13 is R. Simlai's anti-minim reading of Elohim plural with bara singular in Gen 1:1. Same grammatical hobby, different verses and different arguments. The Simlai unit is classical anyway (y. Berakhot 9:1; Bereshit Rabbah 8:9), but it does not attest Philo's lemma."
+  },
+  {
+    "candidate_id": "GP-055",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Showed and during keyword noise",
+    "hostile_critique": "2 Baruch 1–5 is a doom oracle against Jerusalem and the two tribes; the excerpt never even shows the temple vessels. Targum Sheni's 180-day display of temple treasure is a different Esther legend. Matcher garbage."
+  },
+  {
+    "candidate_id": "GP-056",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Something descends from above",
+    "hostile_critique": "Baruch's angel descends into the Holy of Holies; the midrash's dew and manna descend in layers onto the camp. One English verb. The vessel-hiding legend is not what this pair actually shares."
+  },
+  {
+    "candidate_id": "GP-057",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Brightness and form in translation",
+    "hostile_critique": "Aristeas describes handwashing as a moral symbol and a bright quiet hall for the translators. Pseudo-Jonathan blesses Joseph with a diadem and the brightness of his brothers' glory. No shared scene, symbol, or exegesis."
+  },
+  {
+    "candidate_id": "GP-058",
+    "verdict": "CLASSICAL_ATTESTED_FALSE_GAP",
+    "classical_counter_citation": "b. Hagigah 13b; b. Hullin 91b",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Cherubim and seraphim at throne",
+    "hostile_critique": "Fiery cherubim and seraphim standing at the throne and crying the Qedushah is real post-biblical merkavah, but it is already how the Bavli harmonizes Isaiah 6 with Ezekiel 1 and how Hullin 91b stages the angelic trisagion. Heikhalot Rabbati continues a classical stream; there is no 700-year silence."
+  },
+  {
+    "candidate_id": "GP-059",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Principal as English translation accident",
+    "hostile_critique": "Philo calls the breath of life the principal part of the body, set in the face. Tanchuma's עיקר is a Hebrew pun on Rachel עקרה as the mainstay of the house. The parallel exists only in the English gloss 'principal.'"
+  },
+  {
+    "candidate_id": "GP-060",
+    "verdict": "TRIVIAL_OR_COINCIDENTAL",
+    "classical_counter_citation": "none",
+    "transmission_hypothesis": "NA",
+    "motif_summary": "Wronging rich and verbal onaah",
+    "hostile_critique": "Ben Sira's sapiential rich-man/poor-man injury is not the halakhic category of verbal ona'ah, nor God's refusal to name Adam's tree. The Tanchuma itself quotes the rabbinic rule (m. Bava Metzia 4:10; b. Bava Metzia 58b), but that rule is not Ben Sira's point, so the gap claim never gets off the ground."
+  }
+]

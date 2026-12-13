@@ -1,0 +1,15 @@
+{
+  "n_stratum_a": 1189,
+  "size_matched_n_per_group": 750,
+  "raw_group_sizes": {
+    "B": 6093,
+    "C_victorian_pd": 750,
+    "C_modern_ai": 4548
+  },
+  "mean_max_sim_to_B": 0.1346,
+  "mean_max_sim_to_C_victorian_pd": 0.1665,
+  "mean_max_sim_to_C_modern_ai": 0.144,
+  "frac_A_closer_to_C_victorian_than_B": 0.7124,
+  "frac_A_closer_to_C_modern_than_B": 0.5997,
+  "frac_A_closer_to_C_victorian_than_C_modern": 0.6636
+}
